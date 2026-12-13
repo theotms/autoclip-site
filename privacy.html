@@ -9,22 +9,28 @@
 <body>
 <h1>AutoClip privacy policy</h1>
 <p>Last updated 13 December 2026</p>
-<p>AutoClip is a private Windows desktop app. It uses YouTube API Services to upload and manage videos on YouTube channels that its owner connects. The <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> also apply.</p>
+<p>AutoClip is a private Windows desktop app. It uses YouTube API Services to upload and manage videos on YouTube channels that its owner connects, and to show the owner how those channels perform. The <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> also apply.</p>
 <h2>What AutoClip accesses</h2>
 <ul>
 <li>The connected channel's ID, name and handle, to confirm that it is the right channel.</li>
 <li>The ID, processing status, visibility and details of videos uploaded through AutoClip.</li>
 </ul>
+<p>Only if the owner also connects channel analytics, with a separate read-only permission:</p>
+<ul>
+<li>The channel's subscriber count, and the title, description, length, visibility and public counts of the channel's videos.</li>
+<li>YouTube Analytics reports for the channel and its videos: views, watch time, average view duration and percentage, audience retention, and subscribers gained and lost.</li>
+</ul>
 <h2>How it uses this data</h2>
 <p>AutoClip uses the data only to upload the clips its owner approved, check them and change their visibility. An upload sends the video, title, description, tags, language, category, audience setting and disclosures to YouTube.</p>
+<p>AutoClip uses analytics only to show the owner the performance of their own channels and videos. It doesn't use analytics to train AI models, calculate scores, choose or edit clips, or change publishing schedules.</p>
 <h2>Where it is stored</h2>
-<p>AutoClip stores this data on its owner's Windows computer. Windows encrypts the saved Google sign-in for that Windows user. There is no AutoClip server.</p>
+<p>AutoClip stores this data on its owner's Windows computer. Windows encrypts the saved Google sign-in for that Windows user. There is no AutoClip server. Analytics has its own sign-in and its own file.</p>
 <h2>Sharing</h2>
-<p>AutoClip doesn't sell this data, use it for advertising or share it with anyone. It sends data only to Google and YouTube, to do the work described above.</p>
+<p>AutoClip doesn't sell this data, use it for advertising or share it with anyone. It never sends analytics to an AI service. It sends data only to Google and YouTube, to do the work described above.</p>
 <p>AutoClip's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Keeping and deleting data</h2>
-<p>AutoClip refreshes saved YouTube data or deletes it after 30 days. Disconnecting a channel in AutoClip deletes its saved sign-in and clears its saved YouTube data. Backups made by the owner stay on the owner's storage until the owner deletes them.</p>
-<p>You can also remove AutoClip's access at any time on the <a href="https://myaccount.google.com/permissions">Google Account connections page</a>.</p>
+<p>AutoClip refreshes saved YouTube data or deletes it after 30 days. It keeps analytics reports while the owner's permission is valid, and confirms that permission at least every 30 days. It deletes saved analytics when the owner disconnects analytics, when Google reports that the permission ended, or when AutoClip can't confirm the permission for 30 days. If AutoClip was closed at that time, it deletes them when it next runs. Disconnecting a channel in AutoClip deletes its saved sign-in and clears its saved YouTube data. Backups made by the owner stay on the owner's storage until the owner deletes them.</p>
+<p>You can also remove AutoClip's access at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.</p>
 <h2>Contact</h2>
 <p>For privacy questions, open an issue on <a href="https://github.com/theotms/autoclip-site/issues">GitHub</a>.</p>
 <p><a href="index.html">About AutoClip</a></p>
